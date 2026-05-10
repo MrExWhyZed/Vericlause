@@ -66,7 +66,7 @@ async def reconfigure_api(req: ReconfigureRequest):
 @app.post("/upload/")
 async def upload_pdf(file: UploadFile = File(...)):
     """Step 1: Upload a PDF"""
-    if not file.filename.endswith('.pdf'):
+    if not file.filename or (not file.filename.lower().endswith('.pdf') and file.content_type != 'application/pdf'):
         raise HTTPException(400, "Only PDF files allowed")
     
     # Save file
