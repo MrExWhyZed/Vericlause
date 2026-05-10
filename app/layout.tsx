@@ -13,8 +13,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "LuminaAI | Next-Gen Contract Intelligence",
-  description: "Advanced AI operating system for legal risk assessment.",
+  title: "VeriClause | Linguistic Anomaly Detection",
+  description: "Advanced AI operating system for legal risk assessment and contract intelligence.",
 };
 
 export default function RootLayout({
